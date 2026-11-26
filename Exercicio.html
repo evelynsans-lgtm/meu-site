@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Contador de Caracteres</title>
+</head>
+<body>
+
+    <h2>Contador de caracteres</h2>
+
+    <textarea id="comentario"></textarea>
+
+    <p id="contador">0 caracteres</p>
+
+    <script>
+        const comentario = document.getElementById("comentario")
+        const contador = document.getElementById("contador")
+
+        comentario.addEventListener("input", function() {
+            contador.textContent = comentario.value.length + " caracteres"
+        });
+    </script>
+
+</body>
+</html>
